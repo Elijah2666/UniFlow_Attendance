@@ -1,0 +1,739 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    android:id="@+id/main"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F7FA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- TOP BAR -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#1E4ED8"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingLeft="14dp"
+            android:paddingRight="14dp"
+            android:paddingTop="12dp"
+            android:paddingBottom="12dp">
+
+            <ImageView
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:src="@android:drawable/ic_menu_myplaces"
+                android:background="#B5D4F4"
+                android:padding="6dp" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_marginLeft="8dp">
+
+                <!-- ✅ ID ADDED -->
+                <TextView
+                    android:id="@+id/tvTopStudentName"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="John Wanyama"
+                    android:textSize="13sp"
+                    android:textStyle="bold"
+                    android:textColor="#FFFFFF" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Student Dashboard"
+                    android:textSize="10sp"
+                    android:textColor="#B5D4F4" />
+            </LinearLayout>
+
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@android:drawable/ic_dialog_info"
+                app:tint="#FFFFFF" />
+        </LinearLayout>
+
+        <!-- BODY -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- PREMIUM QUICK STATUS CARD -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="24dp"
+                app:cardElevation="0dp"
+                app:strokeWidth="1dp"
+                app:strokeColor="#E2E8F0"
+                android:layout_marginBottom="20dp"
+                app:cardBackgroundColor="@color/white">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:padding="20dp"
+                    android:gravity="center_vertical">
+
+                    <com.airbnb.lottie.LottieAnimationView
+                        android:id="@+id/statusLottie"
+                        android:layout_width="60dp"
+                        android:layout_height="60dp"
+                        app:lottie_autoPlay="true"
+                        app:lottie_loop="true"
+                        app:lottie_url="https://assets10.lottiefiles.com/packages/lf20_afwjh8re.json" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:layout_marginStart="16dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="System Status"
+                            android:textSize="12sp"
+                            android:textColor="@color/text_secondary" />
+
+                        <TextView
+                            android:id="@+id/txtSystemStatus"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="All systems active"
+                            android:textSize="16sp"
+                            android:textStyle="bold"
+                            android:textColor="@color/success" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- ===== CARD 1: MY PROFILE ===== -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="#1E4ED8"
+                android:orientation="vertical"
+                android:padding="12dp"
+                android:layout_marginBottom="12dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="MY PROFILE"
+                    android:textSize="10sp"
+                    android:textStyle="bold"
+                    android:textColor="#B5D4F4"
+                    android:letterSpacing="0.08"
+                    android:layout_marginBottom="8dp" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <!-- Left: Student Details -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:background="#FFFFFF"
+                        android:orientation="vertical"
+                        android:padding="10dp"
+                        android:layout_marginRight="4dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Student details"
+                            android:textSize="9sp"
+                            android:textStyle="bold"
+                            android:textColor="#0A1628"
+                            android:layout_marginBottom="6dp" />
+
+                        <!-- Full Name Row -->
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical"
+                            android:layout_marginBottom="4dp">
+                            <ImageView
+                                android:layout_width="12dp"
+                                android:layout_height="12dp"
+                                android:src="@android:drawable/ic_menu_myplaces"
+                                android:layout_marginRight="4dp" />
+                            <LinearLayout
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:orientation="vertical">
+                                <!-- ✅ ID ADDED -->
+                                <TextView
+                                    android:id="@+id/tvProfileName"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="John Wanyama"
+                                    android:textSize="9sp"
+                                    android:textColor="#374151" />
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Full name"
+                                    android:textSize="8sp"
+                                    android:textColor="#9CA3AF" />
+                            </LinearLayout>
+                        </LinearLayout>
+
+                        <!-- Email Row -->
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical"
+                            android:layout_marginBottom="4dp">
+                            <ImageView
+                                android:layout_width="12dp"
+                                android:layout_height="12dp"
+                                android:src="@android:drawable/ic_dialog_email"
+                                android:layout_marginRight="4dp" />
+                            <LinearLayout
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:orientation="vertical">
+                                <!-- ✅ ID ADDED -->
+                                <TextView
+                                    android:id="@+id/tvProfileEmail"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="j.wan@uni.ac.ke"
+                                    android:textSize="9sp"
+                                    android:textColor="#374151" />
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Email"
+                                    android:textSize="8sp"
+                                    android:textColor="#9CA3AF" />
+                            </LinearLayout>
+                        </LinearLayout>
+
+                        <!-- Student ID Row -->
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical"
+                            android:layout_marginBottom="4dp">
+                            <ImageView
+                                android:layout_width="12dp"
+                                android:layout_height="12dp"
+                                android:src="@android:drawable/ic_menu_agenda"
+                                android:layout_marginRight="4dp" />
+                            <LinearLayout
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:orientation="vertical">
+                                <!-- ✅ ID ADDED -->
+                                <TextView
+                                    android:id="@+id/tvProfileId"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="STU-2024-421"
+                                    android:textSize="9sp"
+                                    android:textColor="#374151" />
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Student ID"
+                                    android:textSize="8sp"
+                                    android:textColor="#9CA3AF" />
+                            </LinearLayout>
+                        </LinearLayout>
+
+                        <!-- Year/Semester Row -->
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical">
+                            <ImageView
+                                android:layout_width="12dp"
+                                android:layout_height="12dp"
+                                android:src="@android:drawable/ic_menu_info_details"
+                                android:layout_marginRight="4dp" />
+                            <LinearLayout
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:orientation="vertical">
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Yr 2 · Sem 1"
+                                    android:textSize="9sp"
+                                    android:textColor="#374151" />
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Year / Semester"
+                                    android:textSize="8sp"
+                                    android:textColor="#9CA3AF" />
+                            </LinearLayout>
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <!-- Right: Attendance Report + Logout -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:background="#FFFFFF"
+                        android:orientation="vertical"
+                        android:padding="10dp"
+                        android:layout_marginLeft="4dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Attendance report"
+                            android:textSize="9sp"
+                            android:textStyle="bold"
+                            android:textColor="#0A1628"
+                            android:layout_marginBottom="6dp" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="78%"
+                            android:textSize="22sp"
+                            android:textStyle="bold"
+                            android:textColor="#1E4ED8"
+                            android:gravity="center"
+                            android:layout_marginBottom="2dp" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Overall attendance"
+                            android:textSize="8sp"
+                            android:textColor="#6B7280"
+                            android:gravity="center"
+                            android:layout_marginBottom="6dp" />
+
+                        <ProgressBar
+                            android:layout_width="match_parent"
+                            android:layout_height="5dp"
+                            android:progress="78"
+                            android:max="100"
+                            style="@style/Widget.AppCompat.ProgressBar.Horizontal"
+                            android:progressTint="#1E4ED8"
+                            android:progressBackgroundTint="#E6F1FB"
+                            android:layout_marginBottom="4dp" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:layout_marginBottom="6dp">
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:text="Present: 39"
+                                android:textSize="8sp"
+                                android:textColor="#9CA3AF" />
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:text="Absent: 11"
+                                android:textSize="8sp"
+                                android:textColor="#9CA3AF"
+                                android:gravity="end" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:background="#FEF3C7"
+                            android:padding="5dp"
+                            android:layout_marginBottom="8dp">
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="⚠ Below 80%"
+                                android:textSize="8sp"
+                                android:textColor="#92400E"
+                                android:textStyle="bold" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:id="@+id/btnLogout"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:background="#FEE2E2"
+                            android:orientation="horizontal"
+                            android:gravity="center"
+                            android:padding="6dp">
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="⏻ Logout"
+                                android:textSize="9sp"
+                                android:textColor="#991B1B"
+                                android:textStyle="bold" />
+                        </LinearLayout>
+
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- ===== CARD 2: SESSION & ATTENDANCE ===== -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="#0A1628"
+                android:orientation="vertical"
+                android:padding="12dp"
+                android:layout_marginBottom="12dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="SESSION &amp; ATTENDANCE"
+                    android:textSize="10sp"
+                    android:textStyle="bold"
+                    android:textColor="#8899BB"
+                    android:letterSpacing="0.08"
+                    android:layout_marginBottom="8dp" />
+
+                <LinearLayout
+                    android:id="@+id/sessionCardContent"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:visibility="gone">
+
+                    <!-- Left: Session Timer -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:background="#13213A"
+                        android:orientation="vertical"
+                        android:padding="10dp"
+                        android:layout_marginRight="4dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="● Live now"
+                            android:textSize="8sp"
+                            android:textColor="#FFFFFF"
+                            android:background="#22C55E"
+                            android:paddingLeft="7dp"
+                            android:paddingRight="7dp"
+                            android:paddingTop="2dp"
+                            android:paddingBottom="2dp"
+                            android:layout_marginBottom="6dp" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:background="#0F2040"
+                            android:orientation="vertical"
+                            android:gravity="center"
+                            android:padding="8dp"
+                            android:layout_marginBottom="8dp">
+
+                            <TextView
+                                android:id="@+id/tvSessionTimer"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="--:--"
+                                android:textSize="24sp"
+                                android:textStyle="bold"
+                                android:textColor="#FFFFFF"
+                                android:letterSpacing="0.08" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Session active"
+                                android:textSize="8sp"
+                                android:textColor="#8899BB" />
+                        </LinearLayout>
+
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="4dp">
+                            <ImageView android:layout_width="12dp" android:layout_height="12dp" android:src="@android:drawable/ic_menu_info_details" app:tint="#8899BB" android:layout_marginRight="4dp" />
+                            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical">
+                                <TextView android:id="@+id/tvSessionCourse" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Course" android:textSize="9sp" android:textColor="#D1D5DB" />
+                                <TextView android:id="@+id/tvSessionCode" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Code" android:textSize="8sp" android:textColor="#6B7280" />
+                            </LinearLayout>
+                        </LinearLayout>
+
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="4dp">
+                            <ImageView android:layout_width="12dp" android:layout_height="12dp" android:src="@android:drawable/ic_menu_mapmode" app:tint="#8899BB" android:layout_marginRight="4dp" />
+                            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical">
+                                <TextView android:id="@+id/tvSessionVenue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Venue" android:textSize="9sp" android:textColor="#D1D5DB" />
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Classroom" android:textSize="8sp" android:textColor="#6B7280" />
+                            </LinearLayout>
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+                    <!-- Right: Mark Attendance -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:background="#FFFFFF"
+                        android:orientation="vertical"
+                        android:padding="10dp"
+                        android:layout_marginLeft="4dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Mark attendance"
+                            android:textSize="10sp"
+                            android:textStyle="bold"
+                            android:textColor="#0A1628"
+                            android:layout_marginBottom="2dp" />
+
+                        <TextView
+                            android:id="@+id/tvAttendanceStatusHint"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Detecting location..."
+                            android:textSize="8sp"
+                            android:textColor="#6B7280"
+                            android:layout_marginBottom="8dp" />
+
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="4dp">
+                            <TextView android:id="@+id/icSessionVerified" android:layout_width="14dp" android:layout_height="14dp" android:text="·" android:textSize="8sp" android:textColor="#1E4ED8" android:background="#E6F1FB" android:gravity="center" android:layout_marginRight="5dp" />
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Session verified" android:textSize="8sp" android:textColor="#374151" />
+                        </LinearLayout>
+
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="4dp">
+                            <TextView android:id="@+id/icLocationVerified" android:layout_width="14dp" android:layout_height="14dp" android:text="·" android:textSize="8sp" android:textColor="#1E4ED8" android:background="#E6F1FB" android:gravity="center" android:layout_marginRight="5dp" />
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Location confirmed" android:textSize="8sp" android:textColor="#374151" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:id="@+id/btnMarkAttendance"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:background="#1D9E75"
+                            android:gravity="center"
+                            android:padding="7dp"
+                            android:layout_marginTop="10dp">
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="✔ Mark present"
+                                android:textSize="9sp"
+                                android:textColor="#FFFFFF"
+                                android:textStyle="bold" />
+                        </LinearLayout>
+
+                    </LinearLayout>
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tvNoActiveSession"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="No active session found for your enrolled course."
+                    android:textColor="#8899BB"
+                    android:textSize="10sp"
+                    android:gravity="center"
+                    android:padding="20dp" />
+
+            </LinearLayout>
+
+            <!-- ===== CARD 3: COURSES ENROLLED ===== -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="#534AB7"
+                android:orientation="vertical"
+                android:padding="12dp"
+                android:layout_marginBottom="12dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="COURSES ENROLLED"
+                    android:textSize="10sp"
+                    android:textStyle="bold"
+                    android:textColor="#CECBF6"
+                    android:letterSpacing="0.08"
+                    android:layout_marginBottom="8dp" />
+
+                <LinearLayout
+                    android:id="@+id/enrolledCoursesList"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+                    <!-- Dynamic items will be added here -->
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tvNoEnrolledCourses"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="You are not enrolled in any courses."
+                    android:textColor="#CECBF6"
+                    android:textSize="10sp"
+                    android:gravity="center"
+                    android:padding="10dp" />
+
+            </LinearLayout>
+
+            <!-- ===== COURSE ENROLLMENT SECTION ===== -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="#FFFFFF"
+                android:orientation="vertical"
+                android:padding="12dp"
+                android:layout_marginTop="12dp"
+                android:layout_marginBottom="12dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Enroll In Course"
+                    android:textSize="11sp"
+                    android:textStyle="bold"
+                    android:textColor="#0A1628"
+                    android:layout_marginBottom="10dp" />
+
+                <Spinner
+                    android:id="@+id/spinnerCourses"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="#F3F4F6"
+                    android:padding="8dp"
+                    android:layout_marginBottom="10dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Venue"
+                    android:textSize="8sp"
+                    android:textColor="#6B7280" />
+
+                <TextView
+                    android:id="@+id/txtVenue"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="No venue selected"
+                    android:textSize="10sp"
+                    android:textStyle="bold"
+                    android:textColor="#1E4ED8"
+                    android:paddingBottom="8dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Lecturer"
+                    android:textSize="8sp"
+                    android:textColor="#6B7280" />
+
+                <TextView
+                    android:id="@+id/txtLecturer"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="No lecturer assigned"
+                    android:textSize="10sp"
+                    android:textStyle="bold"
+                    android:textColor="#111827"
+                    android:paddingBottom="10dp" />
+
+                <LinearLayout
+                    android:id="@+id/btnEnrollCourse"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="#1E4ED8"
+                    android:gravity="center"
+                    android:padding="10dp">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Enroll Course"
+                        android:textColor="#FFFFFF"
+                        android:textStyle="bold"
+                        android:textSize="10sp" />
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- ===== RECENT ATTENDANCE ===== -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Recent attendance"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:textColor="#0A1628"
+                android:layout_marginBottom="8dp" />
+
+            <LinearLayout
+                android:id="@+id/recentAttendanceList"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+                <!-- Dynamic attendance items -->
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- ===== BOTTOM NAV ===== -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#FFFFFF"
+            android:orientation="horizontal"
+            android:paddingTop="8dp"
+            android:paddingBottom="8dp">
+
+            <LinearLayout android:id="@+id/navHome" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+                <ImageView android:layout_width="22dp" android:layout_height="22dp" android:src="@android:drawable/ic_menu_compass" app:tint="#1E4ED8" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Home" android:textSize="8sp" android:textColor="#1E4ED8" />
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/navReport" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+                <ImageView android:layout_width="22dp" android:layout_height="22dp" android:src="@android:drawable/ic_menu_sort_by_size" app:tint="#9CA3AF" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Report" android:textSize="8sp" android:textColor="#9CA3AF" />
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/navDevice" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+                <ImageView android:layout_width="22dp" android:layout_height="22dp" android:src="@android:drawable/ic_menu_call" app:tint="#9CA3AF" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="My device" android:textSize="8sp" android:textColor="#9CA3AF" />
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/navLogout" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+                <ImageView android:layout_width="22dp" android:layout_height="22dp" android:src="@android:drawable/ic_menu_close_clear_cancel" app:tint="#EF4444" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Logout" android:textSize="8sp" android:textColor="#EF4444" />
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

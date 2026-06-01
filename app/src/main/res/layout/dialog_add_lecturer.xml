@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/etLecturerName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Full name"
+        android:inputType="textPersonName"
+        android:layout_marginBottom="10dp" />
+
+    <EditText
+        android:id="@+id/etLecturerEmail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="University email"
+        android:inputType="textEmailAddress"
+        android:layout_marginBottom="10dp" />
+
+    <EditText
+        android:id="@+id/etLecturerStaffId"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Staff ID e.g. LEC-2024-001"
+        android:inputType="textCapCharacters"
+        android:layout_marginBottom="10dp" />
+
+    <EditText
+        android:id="@+id/etLecturerDept"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Department e.g. Computer Science"
+        android:inputType="textCapWords" />
+
+</LinearLayout>

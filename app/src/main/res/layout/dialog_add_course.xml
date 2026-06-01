@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/etCourseName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Course name e.g. Database Systems"
+        android:inputType="textCapWords"
+        android:layout_marginBottom="10dp" />
+
+    <EditText
+        android:id="@+id/etCourseCode"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Course code e.g. CS301"
+        android:inputType="textCapCharacters"
+        android:layout_marginBottom="10dp" />
+
+    <EditText
+        android:id="@+id/etCourseVenue"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Venue e.g. LH-04"
+        android:inputType="textCapCharacters"
+        android:layout_marginBottom="10dp" />
+
+    <EditText
+        android:id="@+id/etCourseLecturer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Lecturer e.g. Dr. A. Kamau"
+        android:inputType="textCapWords" />
+
+</LinearLayout>
